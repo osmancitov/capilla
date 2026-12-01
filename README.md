@@ -6,6 +6,7 @@ Una capilla es un lugar pequeño destinado a la oración. La palabra viene del l
 
 ## Entradas
 
+- [Brota un renuevo](md/261201_brota-un-renuevo.md) · [HTML](https://osmancitov.github.io/capilla/html/261201_brota-un-renuevo.html) · 1 de diciembre de 2026. Una lectura sobre el renuevo que brota del tronco viejo, la paz del lobo con el cordero y los ojos sencillos que ven lo que muchos quisieron ver.
 - [Mensajeros en los montes](md/261130_mensajeros-en-los-montes.md) · [HTML](https://osmancitov.github.io/capilla/html/261130_mensajeros-en-los-montes.html) · 30 de noviembre de 2026. Una lectura sobre el mensaje que corre de boca en boca hasta el fin del mundo y el llamado a dejar las redes, con la fiesta de san Andrés, apóstol.
 - [Rasga los cielos](md/261129_rasga-los-cielos.md) · [HTML](https://osmancitov.github.io/capilla/html/261129_rasga-los-cielos.html) · 29 de noviembre de 2026. Una lectura sobre el grito que rasga los cielos para que Dios baje, el barro en manos del alfarero y la vigilia del portero que espera al dueño de la casa.
 - [Hojas que sanan](md/261128_hojas-que-sanan.md) · [HTML](https://osmancitov.github.io/capilla/html/261128_hojas-que-sanan.html) · 28 de noviembre de 2026. Una lectura sobre el río del agua viva y el árbol cuyas hojas sanan a las naciones, la vigilia que no se deja sorprender y la ciudad donde ya no habrá noche.

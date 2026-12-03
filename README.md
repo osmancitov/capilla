@@ -6,6 +6,7 @@ Una capilla es un lugar pequeño destinado a la oración. La palabra viene del l
 
 ## Entradas
 
+- [Casa sobre la roca](md/261203_casa-sobre-la-roca.md) · [HTML](https://osmancitov.github.io/capilla/html/261203_casa-sobre-la-roca.html) · 3 de diciembre de 2026. Una lectura sobre la casa construida sobre roca que resiste la lluvia, las crecientes y los vientos, la ciudad fuerte de puertas abiertas para el pueblo fiel, y la memoria de san Francisco Javier, presbítero.
 - [El banquete del monte](md/261202_el-banquete-del-monte.md) · [HTML](https://osmancitov.github.io/capilla/html/261202_el-banquete-del-monte.html) · 2 de diciembre de 2026. Una lectura sobre el banquete que Dios prepara en el monte para todos los pueblos, las lágrimas enjugadas y los siete panes y unos cuantos pescados que alcanzan para saciar a la multitud.
 - [Brota un renuevo](md/261201_brota-un-renuevo.md) · [HTML](https://osmancitov.github.io/capilla/html/261201_brota-un-renuevo.html) · 1 de diciembre de 2026. Una lectura sobre el renuevo que brota del tronco viejo, la paz del lobo con el cordero y los ojos sencillos que ven lo que muchos quisieron ver.
 - [Mensajeros en los montes](md/261130_mensajeros-en-los-montes.md) · [HTML](https://osmancitov.github.io/capilla/html/261130_mensajeros-en-los-montes.html) · 30 de noviembre de 2026. Una lectura sobre el mensaje que corre de boca en boca hasta el fin del mundo y el llamado a dejar las redes, con la fiesta de san Andrés, apóstol.

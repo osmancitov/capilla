@@ -6,6 +6,7 @@ Una capilla es un lugar pequeño destinado a la oración. La palabra viene del l
 
 ## Entradas
 
+- [Se abren los ojos](md/261204_se-abren-los-ojos.md) · [HTML](https://osmancitov.github.io/capilla/html/261204_se-abren-los-ojos.html) · 4 de diciembre de 2026. Una lectura sobre los ojos de los ciegos que se abren sin tinieblas, el desierto que se vuelve jardín, la luz que salva, y la memoria de san Juan Damasceno, presbítero y doctor de la Iglesia.
 - [Casa sobre la roca](md/261203_casa-sobre-la-roca.md) · [HTML](https://osmancitov.github.io/capilla/html/261203_casa-sobre-la-roca.html) · 3 de diciembre de 2026. Una lectura sobre la casa construida sobre roca que resiste la lluvia, las crecientes y los vientos, la ciudad fuerte de puertas abiertas para el pueblo fiel, y la memoria de san Francisco Javier, presbítero.
 - [El banquete del monte](md/261202_el-banquete-del-monte.md) · [HTML](https://osmancitov.github.io/capilla/html/261202_el-banquete-del-monte.html) · 2 de diciembre de 2026. Una lectura sobre el banquete que Dios prepara en el monte para todos los pueblos, las lágrimas enjugadas y los siete panes y unos cuantos pescados que alcanzan para saciar a la multitud.
 - [Brota un renuevo](md/261201_brota-un-renuevo.md) · [HTML](https://osmancitov.github.io/capilla/html/261201_brota-un-renuevo.html) · 1 de diciembre de 2026. Una lectura sobre el renuevo que brota del tronco viejo, la paz del lobo con el cordero y los ojos sencillos que ven lo que muchos quisieron ver.

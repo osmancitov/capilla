@@ -6,6 +6,7 @@ Una capilla es un lugar pequeño destinado a la oración. La palabra viene del l
 
 ## Entradas
 
+- [Voz en el desierto](md/261206_voz-en-el-desierto.md) · [HTML](https://osmancitov.github.io/capilla/html/261206_voz-en-el-desierto.html) · 6 de diciembre de 2026. Una lectura sobre la voz que grita en el desierto, el camino que se allana, el consuelo para el pueblo y la paz que brota en la tierra.
 - [Esta es la senda](md/261205_esta-es-la-senda.md) · [HTML](https://osmancitov.github.io/capilla/html/261205_esta-es-la-senda.html) · 5 de diciembre de 2026. Una lectura sobre la voz que muestra el camino, la lluvia sobre la semilla, la luz siete veces mayor y la cosecha que espera trabajadores.
 - [Se abren los ojos](md/261204_se-abren-los-ojos.md) · [HTML](https://osmancitov.github.io/capilla/html/261204_se-abren-los-ojos.html) · 4 de diciembre de 2026. Una lectura sobre los ojos de los ciegos que se abren sin tinieblas, el desierto que se vuelve jardín, la luz que salva, y la memoria de san Juan Damasceno, presbítero y doctor de la Iglesia.
 - [Casa sobre la roca](md/261203_casa-sobre-la-roca.md) · [HTML](https://osmancitov.github.io/capilla/html/261203_casa-sobre-la-roca.html) · 3 de diciembre de 2026. Una lectura sobre la casa construida sobre roca que resiste la lluvia, las crecientes y los vientos, la ciudad fuerte de puertas abiertas para el pueblo fiel, y la memoria de san Francisco Javier, presbítero.

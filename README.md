@@ -6,6 +6,7 @@ Una capilla es un lugar pequeño destinado a la oración. La palabra viene del l
 
 ## Entradas
 
+- [Alas como de águila](md/261209_alas-como-de-aguila.md) · [HTML](https://osmancitov.github.io/capilla/html/261209_alas-como-de-aguila.html) · 9 de diciembre de 2026. Una lectura sobre el peso que se deja en el suelo, las alas que nacen al esperar, el descanso del corazón cansado, y la memoria de san Juan Diego Cuauhtatoatzin.
 - [Llena de gracia](md/261208_llena-de-gracia.md) · [HTML](https://osmancitov.github.io/capilla/html/261208_llena-de-gracia.html) · 8 de diciembre de 2026. Una lectura sobre la voz que busca en el jardín, el saludo del ángel que dice alégrate, el canto nuevo, y la solemnidad de la Inmaculada Concepción de la Santísima Virgen María.
 - [Salta el cojo](md/261207_salta-el-cojo.md) · [HTML](https://osmancitov.github.io/capilla/html/261207_salta-el-cojo.html) · 7 de diciembre de 2026. Una lectura sobre el desierto que florece, las manos cansadas que se fortalecen, el hombre que baja por el techo para ver la luz, y la memoria de san Ambrosio, obispo y doctor de la Iglesia.
 - [Voz en el desierto](md/261206_voz-en-el-desierto.md) · [HTML](https://osmancitov.github.io/capilla/html/261206_voz-en-el-desierto.html) · 6 de diciembre de 2026. Una lectura sobre la voz que grita en el desierto, el camino que se allana, el consuelo para el pueblo y la paz que brota en la tierra.

@@ -6,6 +6,7 @@ Una capilla es un lugar pequeño destinado a la oración. La palabra viene del l
 
 ## Entradas
 
+- [El árbol junto al río](md/261211_el-arbol-junto-al-rio.md) · [HTML](https://osmancitov.github.io/capilla/html/261211_el-arbol-junto-al-rio.html) · 11 de diciembre de 2026. Una lectura sobre la paz que corre como un río, el árbol que da fruto a su tiempo, la sabiduría que se reconoce en las obras, y la memoria de san Dámaso I, papa.
 - [Ríos en la cumbre](md/261210_rios-en-la-cumbre.md) · [HTML](https://osmancitov.github.io/capilla/html/261210_rios-en-la-cumbre.html) · 10 de diciembre de 2026. Una lectura sobre el agua que brota en el yermo, la mano que ayuda, lo pequeño que se vuelve grande, y la memoria de la Bienaventurada Virgen María de Loreto.
 - [Alas como de águila](md/261209_alas-como-de-aguila.md) · [HTML](https://osmancitov.github.io/capilla/html/261209_alas-como-de-aguila.html) · 9 de diciembre de 2026. Una lectura sobre el peso que se deja en el suelo, las alas que nacen al esperar, el descanso del corazón cansado, y la memoria de san Juan Diego Cuauhtatoatzin.
 - [Llena de gracia](md/261208_llena-de-gracia.md) · [HTML](https://osmancitov.github.io/capilla/html/261208_llena-de-gracia.html) · 8 de diciembre de 2026. Una lectura sobre la voz que busca en el jardín, el saludo del ángel que dice alégrate, el canto nuevo, y la solemnidad de la Inmaculada Concepción de la Santísima Virgen María.

@@ -6,6 +6,7 @@ Una capilla es un lugar pequeño destinado a la oración. La palabra viene del l
 
 ## Entradas
 
+- [La justicia y la paz se besan](md/261216_la-justicia-y-la-paz.md) · [HTML](https://osmancitov.github.io/capilla/html/261216_la-justicia-y-la-paz.html) · 16 de diciembre de 2026. Una lectura sobre la pregunta que se lleva al camino, los ojos que se abren y los pies que vuelven a andar, y la justicia que se encuentra con la paz.
 - [El segundo hijo](md/261215_el-segundo-hijo.md) · [HTML](https://osmancitov.github.io/capilla/html/261215_el-segundo-hijo.html) · 15 de diciembre de 2026. Una lectura sobre el hijo que dice no y va a la viña, el puñado de gente humilde que confía y el Señor que escucha el clamor de los pobres.
 - [Descúbrenos tus caminos](md/261214_descubrenos-tus-caminos.md) · [HTML](https://osmancitov.github.io/capilla/html/261214_descubrenos-tus-caminos.html) · 14 de diciembre de 2026. Una lectura sobre la estrella que se levanta en la noche, los caminos que se piden y la senda de los humildes, y la memoria de san Juan de la Cruz.
 - [Testigo de la luz](md/261213_testigo-de-la-luz.md) · [HTML](https://osmancitov.github.io/capilla/html/261213_testigo-de-la-luz.html) · 13 de diciembre de 2026. Una lectura sobre la alegría que da gracias, el camino que se allana con las manos y la voz que es testigo de la luz, en el tercer domingo de Adviento.

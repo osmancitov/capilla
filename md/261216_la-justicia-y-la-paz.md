@@ -10,7 +10,7 @@
 
 Salmo 84,11. [Fuente](https://bible.usccb.org/es/bible/lecturas/121626.cfm)
 
-*Que preguntemos sin miedo si es él o si hay que esperar a otro, y que leamos la respuesta en lo que vemos: ojos que se abren, pies que vuelven a andar, la buena noticia que llega a los que no tienen nada. Que dejemos caer el rocío del cielo sobre la tierra seca. Que la justicia brote del suelo, que la paz la encuentre y la bese, y que nadie tropiece con lo pequeño.*
+*Que preguntemos si es el que ha de venir o si hay que esperar a otro, y que leamos la respuesta en lo que vemos: ojos que se abren, pies que vuelven a andar, la buena noticia que llega a quien no tiene nada. Que dejemos caer el rocío del cielo sobre la tierra seca. Que la justicia brote del suelo, que la paz la encuentre y la bese, que nadie tropiece con lo pequeño.*
 
 [![Los dos mensajeros](../img/261216_la-justicia-y-la-paz_los-dos-mensajeros.jpg)](../img/261216_la-justicia-y-la-paz_los-dos-mensajeros.jpg)
 

@@ -6,6 +6,7 @@ Una capilla es un lugar pequeño destinado a la oración. La palabra viene del l
 
 ## Entradas
 
+- [Hágase en mí](md/261220_hagase-en-mi.md) · [HTML](https://osmancitov.github.io/capilla/html/261220_hagase-en-mi.html) · 20 de diciembre de 2026. Una lectura sobre el sí dicho en una habitación sencilla, la casa que no construimos nosotros y lo imposible que encuentra sitio.
 - [La súplica escuchada](md/261219_la-suplica-escuchada.md) · [HTML](https://osmancitov.github.io/capilla/html/261219_la-suplica-escuchada.html) · 19 de diciembre de 2026. Una lectura sobre la súplica que se escucha cuando ya no se esperaba, el silencio que madura en el pecho y la boca que al fin se abre para alabar.
 - [El hombre justo](md/261218_el-hombre-justo.md) · [HTML](https://osmancitov.github.io/capilla/html/261218_el-hombre-justo.html) · 18 de diciembre de 2026. Una lectura sobre la justicia que se hace sin ruido, el hombre que recibe en casa lo que se le confía y el renuevo que brota del tronco viejo.
 - [El hilo de los nombres](md/261217_el-hilo-de-los-nombres.md) · [HTML](https://osmancitov.github.io/capilla/html/261217_el-hilo-de-los-nombres.html) · 17 de diciembre de 2026. Una lectura sobre la promesa que se cumple por caminos largos, la lista de nombres comunes donde ninguno sobra, y la justicia que florece con la paz.

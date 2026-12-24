@@ -6,6 +6,7 @@ Una capilla es un lugar pequeño destinado a la oración. La palabra viene del l
 
 ## Entradas
 
+- [La tienda y la casa](md/261224_la-tienda-y-la-casa.md) · [HTML](https://osmancitov.github.io/capilla/html/261224_la-tienda-y-la-casa.html) · 24 de diciembre de 2026. Una lectura sobre la casa que no nos toca levantar, la tienda que se ofrece en el patio y el sol que nace de lo alto para guiar nuestros pasos por el camino de la paz.
 - [El nombre que se escribe](md/261223_el-nombre-que-se-escribe.md) · [HTML](https://osmancitov.github.io/capilla/html/261223_el-nombre-que-se-escribe.html) · 23 de diciembre de 2026. Una lectura sobre el nombre que se escribe cuando la voz no alcanza, la plata que se purifica en el fuego y la memoria de san Juan de Kanty.
 - [Lo que se recibe y se entrega](md/261222_lo-que-se-recibe-y-se-entrega.md) · [HTML](https://osmancitov.github.io/capilla/html/261222_lo-que-se-recibe-y-se-entrega.html) · 22 de diciembre de 2026. Una lectura sobre lo que se recibe y se entrega con las manos abiertas, el canto que se dice en voz alta dentro de una casa y la alegría que levanta a los pequeños.
 - [La prisa de la alegría](md/261221_la-prisa-de-la-alegria.md) · [HTML](https://osmancitov.github.io/capilla/html/261221_la-prisa-de-la-alegria.html) · 21 de diciembre de 2026. Una lectura sobre la prisa de la alegría que va a visitar, el saludo que despierta lo que ya saltaba, y la memoria de san Pedro Canisio.

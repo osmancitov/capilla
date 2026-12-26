@@ -6,6 +6,7 @@ Una capilla es un lugar pequeño destinado a la oración. La palabra viene del l
 
 ## Entradas
 
+- [De pie en el cielo abierto](md/261226_de-pie-en-el-cielo-abierto.md) · [HTML](https://osmancitov.github.io/capilla/html/261226_de-pie-en-el-cielo-abierto.html) · 26 de diciembre de 2026. Una lectura sobre el cielo abierto que ve el que perdona, las manos que sueltan la ofensa y la fiesta de san Esteban, protomártir.
 - [Acampó entre nosotros](md/261225_acampo-entre-nosotros.md) · [HTML](https://osmancitov.github.io/capilla/html/261225_acampo-entre-nosotros.html) · 25 de diciembre de 2026. Una lectura sobre el mensajero que corre por los montes, la luz pequeña que la sombra no apaga y la Natividad del Señor.
 - [La tienda y la casa](md/261224_la-tienda-y-la-casa.md) · [HTML](https://osmancitov.github.io/capilla/html/261224_la-tienda-y-la-casa.html) · 24 de diciembre de 2026. Una lectura sobre la casa que no nos toca levantar, la tienda que se ofrece en el patio y el sol que nace de lo alto para guiar nuestros pasos por el camino de la paz.
 - [El nombre que se escribe](md/261223_el-nombre-que-se-escribe.md) · [HTML](https://osmancitov.github.io/capilla/html/261223_el-nombre-que-se-escribe.html) · 23 de diciembre de 2026. Una lectura sobre el nombre que se escribe cuando la voz no alcanza, la plata que se purifica en el fuego y la memoria de san Juan de Kanty.
